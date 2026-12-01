@@ -25,6 +25,8 @@ A deep learning project using a **Convolutional Neural Network (CNN)** with Tens
 - Evaluate model performance.
 - Predict tumor categories from MRI images.
 
+**Kaggle Dataset:** [Brain Tumor Multi-Class Classification CNN](https://www.kaggle.com/datasets/harini0712/brain-tumor-multi-class-classification-cnn)
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
